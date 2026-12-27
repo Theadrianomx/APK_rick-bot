@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1",
-  "size": 69276434,
-  "sha256": "b3a1f246f08a4a55acb95794c4673ca3fc4e67d69dc84d9261514c28f78b5f0f",
-  "notas": "Bot\u00f3n Buscar actualizaci\u00f3n dentro de la app",
+  "versionCode": 12,
+  "versionName": "1.2",
+  "size": 69284626,
+  "sha256": "4f864f8cc8a39b21f67369dc59a5e9ba7f6abcfe4fd95b26e47b4de13a7f18ad",
+  "notas": "Diseño neutro premium con temas a elegir y fondo dinámico",
   "partes": [
     {
       "archivo": "partes/parte-01.b64",
@@ -99,7 +99,7 @@
     },
     {
       "archivo": "partes/parte-24.b64",
-      "bytes": 368581
+      "bytes": 379505
     }
   ]
 }
