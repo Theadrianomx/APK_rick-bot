@@ -4,9 +4,9 @@ Actualizaciones de **Rick Bot Local**: el bot de WhatsApp que vive en el teléfo
 
 La app consulta `version.json` en este repo y, si hay una versión nueva, descarga las partes de `partes/`, las une, verifica tamaño y huella SHA-256, y abre el instalador de Android. Sesión, configuración e imágenes viven solo en el teléfono; aquí solo viaja la APK pública, sin datos ni sesión.
 
-- Versión actual: **v1.4** (versionCode 14)
-- Tamaño APK: 69305106 bytes
-- SHA-256: `df63b09708d115be281f23a9a84e36e10efdb6f90c8adefbb35e6658f6c89110`
+- Versión actual: **v1.5** (versionCode 15)
+- Tamaño APK: 69473169 bytes
+- SHA-256: `d8deca6f2e1a9fb9c5051dd465bf72519d60e447d796c3ddccc859c00b50fdfb`
 
 ## Publicar una versión nueva
 
