@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.3",
-  "size": 69292818,
-  "sha256": "72adf9e2e0f80c230d222d4e6081e7672a6b5094a54e9c7ac13503eacfd36713",
-  "notas": "Explorador por carpetas, crear comandos con imagen y botones por tipo, ayuda buscable",
+  "versionCode": 14,
+  "versionName": "1.4",
+  "size": 69305106,
+  "sha256": "df63b09708d115be281f23a9a84e36e10efdb6f90c8adefbb35e6658f6c89110",
+  "notas": "Inicio holograma: metricas del dispositivo, asistente con voz, 8 colores solidos y 7 nacarados",
   "partes": [
     {
       "archivo": "partes/parte-01.b64",
@@ -99,7 +99,7 @@
     },
     {
       "archivo": "partes/parte-24.b64",
-      "bytes": 390425
+      "bytes": 406809
     }
   ]
 }
