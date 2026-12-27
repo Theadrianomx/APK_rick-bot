@@ -1,104 +1,104 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4",
+  "versionCode": 25,
+  "versionName": "2.5",
   "size": 69759955,
-  "sha256": "9bf05618e51c1ef4c7aa7bfa84caa7fad51ffbd6bc9b061407d40e32a4acc9bb",
-  "notas": "Instalador de dependencias: limite subido a 600 paquetes y 400 MB de descarga",
+  "sha256": "bcddaee8e8859b54bf91a2acda621a01b953df96848a638afd70b90fd85a6cc4",
+  "notas": "IA en linea: clave detectada con estado visible, boton Probar IA, error real (saldo/clave/modelo), respuestas etiquetadas en linea/local, Rick concreto",
   "partes": [
     {
-      "archivo": "partes/v24-parte-01.b64",
+      "archivo": "partes/v25-parte-01.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-02.b64",
+      "archivo": "partes/v25-parte-02.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-03.b64",
+      "archivo": "partes/v25-parte-03.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-04.b64",
+      "archivo": "partes/v25-parte-04.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-05.b64",
+      "archivo": "partes/v25-parte-05.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-06.b64",
+      "archivo": "partes/v25-parte-06.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-07.b64",
+      "archivo": "partes/v25-parte-07.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-08.b64",
+      "archivo": "partes/v25-parte-08.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-09.b64",
+      "archivo": "partes/v25-parte-09.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-10.b64",
+      "archivo": "partes/v25-parte-10.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-11.b64",
+      "archivo": "partes/v25-parte-11.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-12.b64",
+      "archivo": "partes/v25-parte-12.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-13.b64",
+      "archivo": "partes/v25-parte-13.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-14.b64",
+      "archivo": "partes/v25-parte-14.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-15.b64",
+      "archivo": "partes/v25-parte-15.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-16.b64",
+      "archivo": "partes/v25-parte-16.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-17.b64",
+      "archivo": "partes/v25-parte-17.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-18.b64",
+      "archivo": "partes/v25-parte-18.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-19.b64",
+      "archivo": "partes/v25-parte-19.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-20.b64",
+      "archivo": "partes/v25-parte-20.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-21.b64",
+      "archivo": "partes/v25-parte-21.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-22.b64",
+      "archivo": "partes/v25-parte-22.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-23.b64",
+      "archivo": "partes/v25-parte-23.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v24-parte-24.b64",
+      "archivo": "partes/v25-parte-24.b64",
       "bytes": 1013276
     }
   ]
