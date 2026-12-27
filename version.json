@@ -1,105 +1,105 @@
 {
-  "versionCode": 21,
-  "versionName": "2.1",
-  "size": 69735379,
-  "sha256": "2a4400a16026705d2769c37a99bbeedc3e05ac9477feb4e654f7c0c0b4d261c3",
-  "notas": "Supervivencia: revive solo al reiniciar el telefono o actualizar, aguanta pantalla apagada y avisa si el bot se apaga para tocar y volver a encender",
+  "versionCode": 22,
+  "versionName": "2.2",
+  "size": 69739475,
+  "sha256": "750d595d04efca4ee4d35f0a515731d64051da7340efa3c09a725ab3295d98a6",
+  "notas": "Descargas: mvideo, maudio, mtiktok, mreels y myt buscador de YouTube con botones, sin llaves y con aviso si pesa mas de 64 MB",
   "partes": [
     {
-      "archivo": "partes/v21-parte-01.b64",
+      "archivo": "partes/v22-parte-01.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-02.b64",
+      "archivo": "partes/v22-parte-02.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-03.b64",
+      "archivo": "partes/v22-parte-03.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-04.b64",
+      "archivo": "partes/v22-parte-04.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-05.b64",
+      "archivo": "partes/v22-parte-05.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-06.b64",
+      "archivo": "partes/v22-parte-06.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-07.b64",
+      "archivo": "partes/v22-parte-07.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-08.b64",
+      "archivo": "partes/v22-parte-08.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-09.b64",
+      "archivo": "partes/v22-parte-09.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-10.b64",
+      "archivo": "partes/v22-parte-10.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-11.b64",
+      "archivo": "partes/v22-parte-11.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-12.b64",
+      "archivo": "partes/v22-parte-12.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-13.b64",
+      "archivo": "partes/v22-parte-13.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-14.b64",
+      "archivo": "partes/v22-parte-14.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-15.b64",
+      "archivo": "partes/v22-parte-15.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-16.b64",
+      "archivo": "partes/v22-parte-16.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-17.b64",
+      "archivo": "partes/v22-parte-17.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-18.b64",
+      "archivo": "partes/v22-parte-18.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-19.b64",
+      "archivo": "partes/v22-parte-19.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-20.b64",
+      "archivo": "partes/v22-parte-20.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-21.b64",
+      "archivo": "partes/v22-parte-21.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-22.b64",
+      "archivo": "partes/v22-parte-22.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-23.b64",
+      "archivo": "partes/v22-parte-23.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v21-parte-24.b64",
-      "bytes": 980508
+      "archivo": "partes/v22-parte-24.b64",
+      "bytes": 985968
     }
   ]
 }
