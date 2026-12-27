@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2",
-  "size": 69284626,
-  "sha256": "4f864f8cc8a39b21f67369dc59a5e9ba7f6abcfe4fd95b26e47b4de13a7f18ad",
-  "notas": "Diseño neutro premium con temas a elegir y fondo dinámico",
+  "versionCode": 13,
+  "versionName": "1.3",
+  "size": 69292818,
+  "sha256": "72adf9e2e0f80c230d222d4e6081e7672a6b5094a54e9c7ac13503eacfd36713",
+  "notas": "Explorador por carpetas, crear comandos con imagen y botones por tipo, ayuda buscable",
   "partes": [
     {
       "archivo": "partes/parte-01.b64",
@@ -99,7 +99,7 @@
     },
     {
       "archivo": "partes/parte-24.b64",
-      "bytes": 379505
+      "bytes": 390425
     }
   ]
 }
