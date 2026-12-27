@@ -1,105 +1,105 @@
 {
-  "versionCode": 22,
-  "versionName": "2.2",
-  "size": 69739475,
-  "sha256": "750d595d04efca4ee4d35f0a515731d64051da7340efa3c09a725ab3295d98a6",
-  "notas": "Descargas: mvideo, maudio, mtiktok, mreels y myt buscador de YouTube con botones, sin llaves y con aviso si pesa mas de 64 MB",
+  "versionCode": 23,
+  "versionName": "2.3",
+  "size": 69759955,
+  "sha256": "5e1a5f9724026c0d26cf8c34f7fa6db6826d694ad40106b6f28fa7cd05362c17",
+  "notas": "Importar tu propio bot (ZIP, GitHub o archivos sueltos) con resumen de compatibilidad, instalador de dependencias npm, modo integrado/importado y sesion separada",
   "partes": [
     {
-      "archivo": "partes/v22-parte-01.b64",
+      "archivo": "partes/v23-parte-01.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-02.b64",
+      "archivo": "partes/v23-parte-02.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-03.b64",
+      "archivo": "partes/v23-parte-03.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-04.b64",
+      "archivo": "partes/v23-parte-04.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-05.b64",
+      "archivo": "partes/v23-parte-05.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-06.b64",
+      "archivo": "partes/v23-parte-06.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-07.b64",
+      "archivo": "partes/v23-parte-07.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-08.b64",
+      "archivo": "partes/v23-parte-08.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-09.b64",
+      "archivo": "partes/v23-parte-09.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-10.b64",
+      "archivo": "partes/v23-parte-10.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-11.b64",
+      "archivo": "partes/v23-parte-11.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-12.b64",
+      "archivo": "partes/v23-parte-12.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-13.b64",
+      "archivo": "partes/v23-parte-13.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-14.b64",
+      "archivo": "partes/v23-parte-14.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-15.b64",
+      "archivo": "partes/v23-parte-15.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-16.b64",
+      "archivo": "partes/v23-parte-16.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-17.b64",
+      "archivo": "partes/v23-parte-17.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-18.b64",
+      "archivo": "partes/v23-parte-18.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-19.b64",
+      "archivo": "partes/v23-parte-19.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-20.b64",
+      "archivo": "partes/v23-parte-20.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-21.b64",
+      "archivo": "partes/v23-parte-21.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-22.b64",
+      "archivo": "partes/v23-parte-22.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-23.b64",
+      "archivo": "partes/v23-parte-23.b64",
       "bytes": 4000000
     },
     {
-      "archivo": "partes/v22-parte-24.b64",
-      "bytes": 985968
+      "archivo": "partes/v23-parte-24.b64",
+      "bytes": 1013276
     }
   ]
 }
