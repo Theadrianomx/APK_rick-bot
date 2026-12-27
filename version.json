@@ -1,8 +1,105 @@
 {
-  "versionCode": 20,
-  "versionName": "2.0",
-  "size": 69727187,
-  "sha256": "f451800e5460a5bcabf51d765d3847be0eb75a77ab6cae0e95cc90f08b8dcf3d",
-  "notas": "Capsula holograma centrada, cerebro local amplio y voz en linea opcional ElevenLabs con clave solo en tu telefono; voz local por defecto",
-  "url": "https://github.com/Theadrianomx/APK_rick-bot/releases/download/V2.0/Rick.Bot.Local.v2.0.apk"
+  "versionCode": 21,
+  "versionName": "2.1",
+  "size": 69735379,
+  "sha256": "2a4400a16026705d2769c37a99bbeedc3e05ac9477feb4e654f7c0c0b4d261c3",
+  "notas": "Supervivencia: revive solo al reiniciar el telefono o actualizar, aguanta pantalla apagada y avisa si el bot se apaga para tocar y volver a encender",
+  "partes": [
+    {
+      "archivo": "partes/v21-parte-01.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-02.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-03.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-04.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-05.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-06.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-07.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-08.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-09.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-10.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-11.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-12.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-13.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-14.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-15.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-16.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-17.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-18.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-19.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-20.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-21.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-22.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-23.b64",
+      "bytes": 4000000
+    },
+    {
+      "archivo": "partes/v21-parte-24.b64",
+      "bytes": 980508
+    }
+  ]
 }
